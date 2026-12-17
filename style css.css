@@ -2,33 +2,54 @@
 
 body {
 	background-color: wheat;
+	margin: 0; /* Keeps the nav bar flush with the top/sides */
 }
 
 img {
 	width: 300px;
+	border: 3px solid #2c003e;
+	border-radius: 12px;
+	transition: 0.3s ease; /* Makes the hover growth smooth */
 }
 
-ing:hover{
+img:hover {
 	border: dotted 5px purple;
 	width: 400px;
 	border-radius: 70%;
 }
 
-h1{
-	text-decoration: underline wavy gold 5px;
-	color: purple; 
-	letter-spacing: -2px;
-	word-spacing:5px;
-	text-shadow: 2px 2px 5px yellow;
-}
-
-h2 {
-  color: white;
-  text-shadow: 1px 1px 2px black, 0 0 25px blue, 0 0 5px red;
+h1 {
+	color: white;
+	text-shadow: 1px 1px 2px black, 0 0 25px blue, 0 0 5px red;
 }
 
 ul {
 	list-style-type: none;
 	margin: 0;
 	padding: 0;
+	overflow: hidden;
+	background-color: #2c003e;
+	border-bottom: 3px solid gold;
+}
+
+li {
+	float: left; /* Aligns your nav links horizontally */
+}
+
+li a {
+	display: block;
+	color: wheat;
+	text-align: center;
+	padding: 14px 18px;
+	text-decoration: none;
+	font-family: Georgia, serif;
+}
+
+li a:hover:not(.active) {
+	background-color: #4a0068; /* Adds a subtle hover highlight to inactive links */
+}
+
+.active {
+	background-color: black;
+	color: gold;
 }
